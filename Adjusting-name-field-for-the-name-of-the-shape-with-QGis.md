@@ -11,6 +11,7 @@ To make this change, follow these steps:
 
 The video below shows how to make this change.   
 
+https://github.com/octree-gva/decidim-module-geo/assets/8357006/9090a6e4-4759-4cc4-9946-b13a7944ae82
 
-https://github.com/octree-gva/decidim-module-geo/assets/8357006/cccbc246-7e08-4a57-8d16-c5c318eacaf1
+
 
